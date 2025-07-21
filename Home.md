@@ -8,4 +8,4 @@ A Model Context Protocol (MCP) server that exposes OpenAPI endpoints as MCP reso
 - **[Library Usage](https://github.com/ivo-toby/mcp-openapi-server/wiki/Library-usage)** - For developers creating custom MCP servers using this package as a library
 - **[Developer Guide](https://github.com/ivo-toby/mcp-openapi-server/wiki/Developer-guide)** - For contributors and developers working on the codebase
 - **[AuthProvider Guide](https://github.com/ivo-toby/mcp-openapi-server/wiki/AuthProvider-Guide)** - Detailed authentication patterns and examples
-- **[FAQ]()** - FAQ
+- **[FAQ](https://github.com/ivo-toby/mcp-openapi-server/wiki/FAQ)** - FAQ
