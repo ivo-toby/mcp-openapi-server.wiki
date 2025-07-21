@@ -1,5 +1,3 @@
-# User Guide
-
 This section covers how to use the MCP server as an end user with Claude Desktop, Cursor, or other MCP-compatible tools.
 
 ## Overview
